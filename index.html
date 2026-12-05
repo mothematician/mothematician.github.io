@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Monica Sing — Academic Homepage</title>
   <link rel="stylesheet" href="https://latex.vercel.app/style.min.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism.min.css" />
   <style>
     body {
       max-width: 860px;
@@ -80,6 +79,13 @@
       border-top: 1px solid #ddd;
       padding-top: 1rem;
     }
+    a {
+      color: hotpink;
+    }
+
+    a:visited {
+      color: palevioletred;
+    }
 
     /* dark mode */
     .dark-toggle {
@@ -95,11 +101,15 @@
       color: unset;
       -webkit-text-fill-color: unset;
     }
+
+    .latex-dark a {
+      color: #ff69b4;
+    }
   </style>
 </head>
 <body>
 
-  <button id="dark-mode-toggle" class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+  <button id="dark-mode-toggle" class="dark-toggle" aria-label="Toggle dark mode">🌚</button>
 
   <header>
     <h1>Monica Sing</h1>
@@ -114,15 +124,13 @@
       <!-- <img src="https://via.placeholder.com/140" alt="Profile photo of Your Name" /> -->
       <div class="bio">
         <p>
-          I am a rising senior in the Department of Mathematics at Princeton University. I am from Phnom Penh, Cambodia.
+          I am a senior in the Department of Mathematics at Princeton University. I am from ភ្នំពេញ (Phnom Penh), Cambodia.
           <!-- ,advised by <a href="#">Prof. Advisor Name</a>. -->
           Recently, I've been interested in a wide range of topics in low-dimensional topology, including but not limited to Knot Theory and 3-, 4-manifold Theory. 
         </p>
         <p>
-          Outside of math, I enjoy singing (Old NasSoul acapella), traveling, boxing, cooking, various forms of skating<label for="sn-1" class="sidenote-toggle sidenote-number"></label>
-          <input type="checkbox" id="sn-1" class="sidenote-toggle" />
-          <span class="sidenote">I managed to do an Ollie in 9th grade.</span>,
-          various forms of visual arts (graphic design, bookmaking, junkjournaling), and working at makerspaces.
+          Outside of math, I enjoy singing (Old NasSoul acapella), traveling, boxing, cooking, various forms of skating<label for="sn-1" class="sidenote-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="sidenote-toggle" /><span class="sidenote">I managed to do an Ollie in 9th grade.</span>,
+          various forms of visual arts (graphic design<label for="sn-2" class="sidenote-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="sidenote-toggle" /><span class="sidenote"><a href="design.html" target="_blank">some works!</a></span>, bookmaking, junkjournaling), and working at makerspaces.
         </p>
         <!-- <p>
           Before my PhD, I completed my BSc in Mathematics at [Undergraduate University].
@@ -145,32 +153,54 @@
       <h2>Whereabouts</h2>
       <ul class="news-list">
         <li>
+          <span class="news-date">Jan 2027</span>
+          <span>Nebraska Conference for Undergraduate Wisdom in Mathematics (NUCWM), Lincoln, NE</span>
+        </li>
+        <li>
+          <span class="news-date">Jan 2027</span>
+          <span>Joint Mathematics Meetings (JMM) 2027, Chicago, IL</span>
+        </li>
+        <li>
+          <span class="news-date">Dec 2026</span>
+          <span>Tech Topology, Georgia Tech, Atlanta, GA</span>
+        </li>
+        <li>
+          <span class="news-date">Nov 2026</span>
+          <span>Caltech Mathathon, Pasadena, CA</span>
+        </li>
+        <li>
+          <span class="news-date">Oct 2026</span>
+          <span>GROW Conference 2026, Columbia University, New York City, NY</span>
+        </li>
+        <li>
           <span class="news-date">May-Aug 2026</span>
-          <span>Princeton Informal Topology Summer School 2026, New Jersey</span>
+          <span>Princeton Informal Topology Summer School 2026, Princeton, NJ</span>
         </li>
         <li>
           <span class="news-date">July 2026</span>
-          <span>IAS PCMI Knotted Surfaces in Four-Manifolds, Park City, Utah</span>
+          <span>IAS PCMI Knotted Surfaces in Four-Manifolds, Park City, UT</span>
         </li>
         <li>
           <span class="news-date">Jun 2026</span>
-          <span>Geometry and Topology in Low Dimensions, Budapest, Hungary</span>
+          <span>Geometry and Topology in Low Dimensions (GTLD), Budapest, Hungary<br />
+          <!-- <a href="assets/dog.jpg" target="_blank">[Takeaways - coming soon]</a></span> -->
         </li>
         <li>
           <span class="news-date">Jan-May 2026</span>
-          <span>Study Abroad at Budapest Semesters in Mathematics, Hungary</span>
+          <span>Study Abroad at Budapest Semesters in Mathematics, Hungary<br />
+          <a href="budapest.html" target="_blank">[Favourite Places]</a></span>
         </li>
         <li>
           <span class="news-date">Nov 2025</span>
-          <span>Undergraduate Math Day, University of Dayton, Ohio</span>
+          <span>Undergraduate Math Day, University of Dayton, Dayton, OH</span>
         </li>
         <li>
           <span class="news-date">Jun-Aug 2025</span>
-          <span>Summer Research in Proof Theory at University of Groningen, Netherlands</span>
+          <span>Summer Research in Proof Theory at University of Groningen, The Netherlands</span>
         </li>
         <li>
           <span class="news-date">Sep 2024</span>
-          <span>GROW Conference, Columbia University, New York</span>
+          <span>GROW Conference 2024, Columbia University, New York City, NY</span>
         </li>
         <li>
           <span class="news-date">Aug 2023</span>
@@ -180,39 +210,6 @@
     </section>
 
     <hr />
-
-    <!-- Research / Publications
-    <section id="publications">
-      <h2>Publications</h2>
-
-      <h3>Preprints</h3>
-      <ol class="pub-list">
-        <li>
-          <strong>Title of Your Preprint Paper</strong><br />
-          <u>Your Name</u>, Co-author Name, Another Author.<br />
-          <span class="pub-venue">arXiv preprint, 2026.</span><br />
-          <span class="pub-links">
-            <a href="#">[arXiv]</a>
-            <a href="#">[PDF]</a>
-            <a href="#">[Code]</a>
-          </span>
-        </li>
-      </ol>
-
-      <h3>Conference Papers</h3>
-      <ol class="pub-list">
-        <li>
-          <strong>Title of Your Conference Paper</strong><br />
-          <u>Your Name</u>, Co-author Name.<br />
-          <span class="pub-venue">Proceedings of [Conference Name] (CONF), 2025.</span><br />
-          <span class="pub-links">
-            <a href="#">[Paper]</a>
-            <a href="#">[Slides]</a>
-            <a href="#">[Poster]</a>
-          </span>
-        </li>
-      </ol>
-    </section> -->
 
     <!-- <hr /> -->
 
@@ -227,31 +224,64 @@
 
     <!-- <hr /> -->
 
-    <!-- Talks & Misc -->
-    <section id="talks">
-      <h2>Talks & Presentations</h2>
+    <section id="publications">
+      <h2>Papers & Preprints</h2>
       <ul>
         <li>
-          <em>On Morse Theory, Handle Decompositions, and Knots</em>, Geometry and Topology in Low Dimensions, Budapest, Jun 2026.
-          <a href="assets/gtldposterfinal4.pdf" target="_blank">[Poster]</a>
-          <a href="https://drp.elte.hu/wordpress/wp-content/uploads/2026/06/Monica_Sing.pdf" target="_blank">[Junior Paper for background on Morse Theory]</a>
-        </li>
-        <li>
-          <em>Bounding Proof Length After Cut Elimination in Intuitionistic Propositional Logic</em>, Undergraduate Mathematics Day, University of Dayton, Nov 2025.
-          <a href="assets/logictalk.pdf" target="_blank">[Slides]</a>
+          <em>On the Tri-Plane Crossing Number of Knotted Surfaces</em> (In preparation, Joint Work).
         </li>
       </ul>
     </section>
 
     <hr />
 
-    <section id="talks">
-      <h2>Misc. Projects</h2>
+    <!-- <section id="publications">
+      <h2>Publications</h2>
+      <ul class="pub-list">
+        <li>
+          <strong>On the Tri-Plane Crossing Number of Knotted Surfaces</strong> (In preparation, Joint Work)
+          <u>Monica Sing</u>, Co-author Name, Another Author.<br />
+          <span class="pub-venue">arXiv preprint, 2026.</span><br />
+          <span class="pub-links">
+            <a href="#">[arXiv]</a>
+            <a href="#">[PDF]</a>
+            <a href="#">[Code]</a>
+          </span>
+        </li>
+      </ul>
+    </section> 
+
+      <h3>Preprints</h3>
+      <ol class="pub-list">
+        
+      </ol>
+
+      <h3>Conference Papers</h3>
+      <ol class="pub-list">
+        <li>
+          <strong>Title of Your Conference Paper</strong><br />
+          <u>Your Name</u>, Co-author Name.<br />
+          <span class="pub-venue">Proceedings of [Conference Name] (CONF), 2025.</span><br />
+          <span class="pub-links">
+            <a href="#">[Paper]</a>
+            <a href="#">[Slides]</a>
+            <a href="#">[Poster]</a>
+          </span>
+        </li>
+      </ol> 
+
+    <hr /> -->
+
+    <section id="projects">
+      <h2>Projects</h2>
       <ul>
+        <li>
+          <em>Senior thesis on Geometric Topology!</em> 2026   
+        </li>
         <li>
           <em>Morse Theory</em> (Junior Paper and BSM DRP), 2026
           <a href="https://drp.elte.hu/wordpress/wp-content/uploads/2026/06/Monica_Sing.pdf" target="_blank">[Write Up]</a>
-          <a href="assets/MorseTheoryJun24.pdf">(Corrected Errors)</a>        
+          <a href="assets/MorseTheoryJun24.pdf" target="_blank">(Corrected Errors)</a>        
         </li>
         <li>
           <em>Introduction to the Torelli Group</em> (Junior Seminar), 2025
@@ -272,20 +302,98 @@
       </ul>
     </section>
 
+    <hr />
+
+    <!-- Talks & Misc -->
+    <section id="talks">
+      <h2>Talks & Presentations</h2>
+      <ul>
+        <li>
+          <em>On the Tri-plane Crossing Number of Knotted Surfaces</em> (Joint Work) @
+          <ul>
+            <li>Nebraska Conference for Wisdom in Mathematics, Jan 2027</li>
+            <li>Joint Mathematics Meetings, AMS-MAA-SIAM Special Session on Research in Mathematics by Undergraduates and Students in Post-Baccalaureate Programs, II, Jan 2027</li>
+            <li>Tech Topology Conference, Dec 2026</li>
+          </ul>
+          <!--<a href="assets/xml.pdf" target="_blank">[Slides]</a>-->
+        </li>
+        <li>
+          <em>Tri-plane diagrams and Minimum Crossing Number of Knotted Surfaces</em> (Joint Work) @ PCMI, Jul 2026.
+          <a href="assets/xml.pdf" target="_blank">[Slides]</a>
+        </li>
+        <li>
+          <em>On Morse Theory, Handle Decompositions, and Knots</em> @ GTLD, Budapest, Jun 2026.
+          <a href="assets/gtldposterfinal4.pdf" target="_blank">[Poster]</a>
+          <a href="https://drp.elte.hu/wordpress/wp-content/uploads/2026/06/Monica_Sing.pdf" target="_blank">[Junior Paper for background on Morse Theory]</a>
+        </li>
+        <li>
+          <em>Bounding Proof Length After Cut Elimination in Intuitionistic Propositional Logic</em> @ Undergraduate Mathematics Day, University of Dayton, Nov 2025.
+          <a href="assets/logictalk.pdf" target="_blank">[Slides]</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- <hr />
+
+    <section id="talks">
+      <h4>Misc</h4>
+      
+      <ul>
+        <li>
+          Graphic Design 
+          <a href="#" target="_blank">"Portfolio"</a>
+        </li>
+        <li>
+          <a href="#" target="_blank">Bookmaking</a>
+        </li>
+        <li>
+          <a href="#" target="_blank">Photos</a>  from around the world
+        </li>
+      </ul>
+    </section> -->
+
+    <!-- <hr />
+
+    <section id="notes">
+      <h2>Notes</h2>
+      <ul>
+        <li><strong>BSM/ELTE Low-Dimensional Topology (Knot Theory)</strong> Uploading soon</li>
+      </ul>
+    </section> -->
+
+    <hr />
+
+    <section id="Friends">
+      <h2>Friends</h2>
+      <ul>
+        <li>coming soon</li>
+      </ul>
+    </section>
+
+
+
   </main>
 
   <footer>
-    Last updated: June 2026 ·
+    Last updated: Oct 2026 ·
     Design based on <a href="https://latex.vercel.app" target="_blank">LaTeX.css</a>
     by Vincent Dörig.
   </footer>
 
 <script>
-  const toggle = document.querySelector("#dark-mode-toggle");
-  toggle.addEventListener('click', () => {
-    document.body.classList.toggle("latex-dark");
-    toggle.textContent = document.body.classList.contains("latex-dark") ? "☀️" : "🌙";
-  });
+  const toggle = document.getElementById('dark-mode-toggle');
+
+    if (localStorage.getItem('theme') === 'dark') {
+    document.body.classList.add('latex-dark');
+    toggle.textContent = '🌝';
+    }
+
+    toggle.addEventListener('click', () => {
+    document.body.classList.toggle('latex-dark');
+    const isDark = document.body.classList.contains('latex-dark');
+    toggle.textContent = isDark ? '🌝' : '🌚';
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
 </script>
 </body>
 </html>
