@@ -78,6 +78,12 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
     }
 
+    /* covers variant: fewer, bigger tiles, centered */
+    .poster-grid.covers {
+      grid-template-columns: repeat(auto-fit, minmax(170px, 300px));
+      justify-content: center;
+    }
+
     /* ── Lightbox (pop-up viewer) ────────────── */
     .lightbox {
       border: none;
@@ -314,6 +320,18 @@
         <figcaption>Posters for <a href="https://cst.princeton.edu/studiolab/radlab" target="_blank">RadLab</a>.</figcaption>
       </figure>
 
+      <figure class="work grid-work">
+        <div class="poster-grid covers">
+          <a class="poster" href="design/onssamedrugs.jpeg" data-caption="Cover art for <i>Same Drugs</i>">
+            <img src="design/onssamedrugs.jpeg" alt="Same Drugs cover art: a drawing of a campus building at night under a moon labeled Old NasSoul" loading="lazy" />
+          </a>
+          <a class="poster" href="design/onssoulsession.png" data-caption="Cover art for <i>Soul Session</i>">
+            <img src="design/onssoulsession.png" alt="Soul Session cover art: a vintage microphone wrapped in orange and blue ribbons with music notes" loading="lazy" />
+          </a>
+        </div>
+        <figcaption>Cover art for <a href="https://open.spotify.com/artist/6Mz0mWTwxMusP89zxR3Las" target="_blank">Old NasSoul</a>.</figcaption>
+      </figure>
+
       <figure class="work scrapbook-work">
         <div class="scrapbook">
           <img src="design/gtm-1.jpg" alt="Yellow hardcover styled like a Graduate Texts in Mathematics book, in a clear acrylic case" loading="lazy" />
@@ -323,7 +341,7 @@
           <img src="design/gtm-4.jpg" alt="Flipping through the printed notes" loading="lazy" />
           <img src="design/gtm-5.jpg" alt="The book opened flat with pages fanned out" loading="lazy" />
         </div>
-        <figcaption>A collection of selected math notes I've written, bound as a Graduate Texts in Mathematics–style hardcover, <i>VIS 245 Book as Sculpture</i> Final Project.</figcaption>
+        <figcaption>A collection of selected math notes I've written, bound as a Graduate Texts in Mathematics–style hardcover, <i>VIS 245 Book as Sculpture</i> Final Project (Apr 2025).</figcaption>
       </figure>
 
       <figure class="work flipbook" tabindex="0">
@@ -341,7 +359,7 @@
           <span class="flip-count"></span>
           <button class="flip-next" aria-label="Next page">→</button>
         </div>
-        <figcaption><em>monica's collections</em>, a zine about some things I collect, <i>VIS 245 Book as Sculpture</i>.</figcaption>
+        <figcaption><em>monica's collections</em>, a zine about some things I collect, <i>VIS 245 Book as Sculpture</i> (Feb 2025).</figcaption>
       </figure>
 
       <!-- ══════════ TEMPLATES (copy, paste above this comment, edit) ══════════
