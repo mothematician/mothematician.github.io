@@ -103,6 +103,9 @@
       margin: 0.7rem auto 0;
       max-width: 640px;
     }
+    .lightbox-caption:empty {
+      display: none;
+    }
     .lightbox button {
       position: fixed;
       background: none;
@@ -415,8 +418,8 @@
   function lbShow(n) {
     lbIndex = (n + lbItems.length) % lbItems.length;
     const a = lbItems[lbIndex];
-    lbImg.src = a.getAttribute('href');
-    lbImg.alt = a.querySelector('img').alt;
+    lbImg.src = a.getAttribute('href') || a.src;   // poster link or scrapbook photo
+    lbImg.alt = a.alt || a.querySelector('img').alt;
     lbCap.innerHTML = a.dataset.caption || '';
   }
 
@@ -438,9 +441,13 @@
     if (e.key === 'ArrowRight') lbShow(lbIndex + 1);
   });
 
-  // ── Scrapbook: click a photo to open it full size ──
+  // ── Scrapbook: click a photo to open it in the pop-up viewer (no caption) ──
   document.querySelectorAll('.scrapbook img').forEach(img => {
-    img.addEventListener('click', () => window.open(img.src, '_blank'));
+    img.addEventListener('click', () => {
+      lbItems = [...img.closest('.scrapbook').querySelectorAll('img')];
+      lbShow(lbItems.indexOf(img));
+      lb.showModal();
+    });
   });
 
   // ── Flipbooks ──
